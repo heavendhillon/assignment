@@ -1,0 +1,13 @@
+body{
+    background-color: black;
+}
+.header{
+ color:greenyellow;   
+  font-family: "Changa One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  border: 20px solid yellow;
+  padding:150px;
+  width:300px;
+  margin:0 auto;
+}
